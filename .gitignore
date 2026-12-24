@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.env.*
+*.bak
+clients/*/outputs/
+clients/*/_cache/
+node_modules/

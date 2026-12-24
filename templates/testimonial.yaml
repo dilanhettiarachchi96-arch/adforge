@@ -1,0 +1,14 @@
+name: testimonial
+pace: trust-building
+transitions:
+  - "quote reveal"
+  - "lower-third slide"
+  - "soft cut"
+badge_style: "review card"
+safe_zones:
+  9x16: {top: 0.14, bottom: 0.22, sides: 0.06}
+  1x1: {top: 0.06, bottom: 0.08, sides: 0.06}
+  16x9: {top: 0.06, bottom: 0.08, sides: 0.05}
+subtitle:
+  font: Noto Sans Sinhala
+  style: tiktok_word_highlight

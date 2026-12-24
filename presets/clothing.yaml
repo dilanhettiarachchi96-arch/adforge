@@ -1,0 +1,14 @@
+default_template: product_showcase
+script_structure:
+  - hook
+  - problem
+  - solution
+  - offer
+  - cta
+visual_style: "editorial fashion, smooth zooms, fabric texture closeups"
+music_mood: "stylish, premium, confident"
+text_animation: "clean kinetic typography"
+timings:
+  15: {hook: 2, body: 9, offer: 2, cta: 2}
+  30: {hook: 3, body: 20, offer: 4, cta: 3}
+  45: {hook: 4, body: 31, offer: 6, cta: 4}

@@ -1,0 +1,14 @@
+name: luxury
+pace: slow-premium
+transitions:
+  - "soft fade"
+  - "light sweep"
+  - "macro push"
+badge_style: "minimal gold line"
+safe_zones:
+  9x16: {top: 0.14, bottom: 0.22, sides: 0.06}
+  1x1: {top: 0.06, bottom: 0.08, sides: 0.06}
+  16x9: {top: 0.06, bottom: 0.08, sides: 0.05}
+subtitle:
+  font: Noto Sans Sinhala
+  style: tiktok_word_highlight

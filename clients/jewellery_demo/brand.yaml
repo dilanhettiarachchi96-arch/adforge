@@ -1,0 +1,30 @@
+# MOCK CLIENT - replace these values with real client details.
+business_name: "Celeste Jewels" # MOCK
+logo: assets/logo.png # MOCK auto-generated
+colors:
+  primary: "#101010"
+  accent: "#D4AF37"
+  bg: "#111111"
+fonts:
+  heading: "Inter"
+  sinhala: "Noto Sans Sinhala"
+industry: jewellery
+template: luxury
+tone: luxury
+language: both
+product: "22K gold bridal collection" # MOCK
+offer: "Free jewellery cleaning for every purchase" # MOCK
+price: "From Rs. 89,000" # MOCK
+cta:
+  type: whatsapp
+  value: "+94 77 111 1111" # MOCK
+duration: 30
+mock: true
+review_copy: true
+mock_note_si: "MOCK: මෙය පරීක්ෂණ දත්තයකි. සැබෑ විස්තර පසුව ඇතුළත් කරන්න."
+assets:
+  - assets/product_1.png
+  - assets/product_2.png
+  - assets/product_3.png
+  - assets/product_4.png
+  - assets/product_5.png

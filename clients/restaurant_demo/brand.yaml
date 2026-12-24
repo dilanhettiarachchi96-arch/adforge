@@ -1,0 +1,30 @@
+# MOCK CLIENT - replace these values with real client details.
+business_name: "Spice Garden Bistro" # MOCK
+logo: assets/logo.png # MOCK auto-generated
+colors:
+  primary: "#7A1E12"
+  accent: "#FFB000"
+  bg: "#FFF6EC"
+fonts:
+  heading: "Inter"
+  sinhala: "Noto Sans Sinhala"
+industry: restaurant
+template: sale_offer
+tone: warm
+language: both
+product: "Family rice and curry meal" # MOCK
+offer: "Free dessert for dine-in orders today" # MOCK
+price: "Rs. 2,950" # MOCK
+cta:
+  type: address
+  value: "No. 10, Main Street, Colombo" # MOCK
+duration: 30
+mock: true
+review_copy: true
+mock_note_si: "MOCK: මෙය පරීක්ෂණ දත්තයකි. සැබෑ විස්තර පසුව ඇතුළත් කරන්න."
+assets:
+  - assets/product_1.png
+  - assets/product_2.png
+  - assets/product_3.png
+  - assets/product_4.png
+  - assets/product_5.png

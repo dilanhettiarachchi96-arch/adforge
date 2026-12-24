@@ -1,0 +1,14 @@
+default_template: product_showcase
+script_structure:
+  - hook
+  - problem
+  - solution
+  - offer
+  - cta
+visual_style: "clean tech, glossy highlights, spec cards"
+music_mood: "futuristic, precise, energetic"
+text_animation: "snappy cards and spec reveals"
+timings:
+  15: {hook: 2, body: 9, offer: 2, cta: 2}
+  30: {hook: 3, body: 20, offer: 4, cta: 3}
+  45: {hook: 4, body: 31, offer: 6, cta: 4}

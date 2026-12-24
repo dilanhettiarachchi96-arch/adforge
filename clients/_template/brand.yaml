@@ -1,0 +1,25 @@
+# Copy this folder to clients/<client_name>/ and edit this file.
+business_name: "Your Business Name"
+logo: assets/logo.png
+colors:
+  primary: "#111111"
+  accent: "#FFD166"
+  bg: "#FAFAFA"
+fonts:
+  heading: "Inter"
+  sinhala: "Noto Sans Sinhala"
+industry: clothing
+template: product_showcase
+tone: friendly
+language: both
+product: "Your product or service"
+offer: "Your offer"
+price: "Your price"
+cta:
+  type: whatsapp
+  value: "+94 77 000 0000"
+duration: 30
+mock: false
+review_copy: true
+mock_note_si: "මෙය පරීක්ෂණ සිංහල පෙළකි"
+assets: []

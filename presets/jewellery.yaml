@@ -1,0 +1,14 @@
+default_template: luxury
+script_structure:
+  - hook
+  - problem
+  - solution
+  - offer
+  - cta
+visual_style: "macro shine, gold shimmer, slow elegant camera moves"
+music_mood: "luxury piano, soft sparkle"
+text_animation: "elegant fades and shimmer accents"
+timings:
+  15: {hook: 2, body: 9, offer: 2, cta: 2}
+  30: {hook: 3, body: 20, offer: 4, cta: 3}
+  45: {hook: 4, body: 31, offer: 6, cta: 4}
